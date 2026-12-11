@@ -95,3 +95,11 @@ footer.site{border-top:1px solid var(--line);background:#12161f;padding:26px 0 4
 footer.site .wrap{display:flex;gap:18px;flex-wrap:wrap}
 .disclaimer{font-size:12.5px;color:var(--muted);margin-top:14px}
 .kicker{font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--teal)}
+
+/* ---- back to hub ---- */
+.back{display:inline-flex;align-items:center;font-size:14px;color:var(--muted);text-decoration:none;
+  padding-right:14px;margin-right:-8px;border-right:1px solid var(--line);white-space:nowrap}
+.back:hover{color:var(--pink);text-decoration:none}
+@media (max-width:640px){
+  .back{font-size:13px;padding-right:11px;margin-right:-6px}
+}
