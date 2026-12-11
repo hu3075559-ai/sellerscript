@@ -114,3 +114,13 @@ main.wrap p { margin: 0 0 15px; }
 @media (max-width:600px){
   main.wrap h2 { margin-top: 30px; }
 }
+
+/* center the prose column */
+main > h1, main > h2, main > h3, main > p, main > ul, main > ol,
+main > table, main > blockquote, main > .card,
+article.page > h1, article.page > h2, article.page > h3, article.page > p,
+article.page > ul, article.page > ol, article.page > table,
+article.page > blockquote, article.page > .card,
+main.wrap > h1, main.wrap > h2, main.wrap > h3, main.wrap > p,
+main.wrap > ul, main.wrap > ol, main.wrap > table, main.wrap > blockquote,
+main.wrap > .card { margin-left: auto; margin-right: auto; }
