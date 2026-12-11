@@ -124,3 +124,8 @@ article.page > blockquote, article.page > .card,
 main.wrap > h1, main.wrap > h2, main.wrap > h3, main.wrap > p,
 main.wrap > ul, main.wrap > ol, main.wrap > table, main.wrap > blockquote,
 main.wrap > .card { margin-left: auto; margin-right: auto; }
+
+/* guide pages: single reading column */
+body.doc main.wrap > section.block{max-width:760px;margin-left:auto;margin-right:auto}
+body.doc h1{letter-spacing:-.02em}
+body.doc p{line-height:1.75}
