@@ -162,6 +162,7 @@ gtag('config', 'G-CG8J72909Z');
       btn.addEventListener('click', function () {
         var el = document.getElementById(btn.getAttribute('data-copy-target'));
         var text = el.getAttribute('data-plain') || el.innerText;
+        if (window.ssCopy) { window.ssCopy(text, btn, 'Copied ✓', 'Press Ctrl+C'); return; }
         if (navigator.clipboard) navigator.clipboard.writeText(text).catch(function () {});
         btn.textContent = 'Copied ✓';
         setTimeout(function () { btn.textContent = 'Copy title'; }, 1600);

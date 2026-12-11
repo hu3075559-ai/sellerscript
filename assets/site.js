@@ -51,19 +51,42 @@
       var el = document.getElementById(btn.getAttribute('data-copy-target'));
       if (!el) return;
       var text = el.getAttribute('data-plain') || el.innerText || el.value || '';
-      function done() {
-        var old = btn.textContent;
-        btn.textContent = 'Copied ✓';
-        setTimeout(function () { btn.textContent = old; }, 1600);
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(done).catch(done);
-      } else {
-        var ta = document.createElement('textarea');
-        ta.value = text; document.body.appendChild(ta); ta.select();
-        try { document.execCommand('copy'); } catch (e) { /* noop */ }
-        document.body.removeChild(ta); done();
-      }
+      ssCopy(text, btn);
     });
   });
+
+  /* Copy helper shared with the tool pages: only reports "Copied" when the text
+   * really reached the clipboard, otherwise asks for a manual Ctrl+C. */
+  function ssCopy(text, btn, okLabel, failLabel) {
+    var original = btn.getAttribute('data-label') || btn.textContent;
+    btn.setAttribute('data-label', original);
+    function report(ok) {
+      btn.textContent = ok ? (okLabel || 'Copied ✓') : (failLabel || 'Press Ctrl+C');
+      setTimeout(function () { btn.textContent = original; }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(
+        function () { report(true); },
+        function () { report(legacyCopy(text)); }
+      );
+      return;
+    }
+    report(legacyCopy(text));
+  }
+
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  window.ssCopy = ssCopy;
 })();
