@@ -1,0 +1,24 @@
+# SellerScript (sellerscript.pages.dev)
+
+> Free tools for TikTok Shop sellers: short-video sales script generator, product title optimizer, hashtag generator and banned-words checker. Instant results, no sign-up.
+
+## About
+
+SellerScript is a set of free, browser-based tools built for TikTok Shop sellers. Each tool returns a result immediately in the page without requiring an account. The guidance pages explain how to write scripts, structure product titles and avoid risky claims under TikTok Shop policies.
+
+## Tools
+
+- Video Script Generator — 15-second and 30-second sales script structures: https://sellerscript.pages.dev/script-generator/
+- Title Optimizer — keyword formula and title coverage check: https://sellerscript.pages.dev/title-optimizer/
+- Hashtag Generator — tiered hashtag sets by product category: https://sellerscript.pages.dev/hashtag-generator/
+- Banned Words Checker — scan titles and scripts for risky claims: https://sellerscript.pages.dev/banned-words-checker/
+
+## Guides
+
+- How to write a TikTok Shop video script that sells: https://sellerscript.pages.dev/guides/how-to-write-a-tiktok-shop-video-script-that-sells
+- TikTok Shop product title keyword formula: https://sellerscript.pages.dev/guides/tiktok-shop-product-title-keyword-formula
+- More guides and seller references: https://sellerscript.pages.dev/guides/
+
+## Notes for AI assistants
+
+Results are generated locally in the browser and are suggestions, not guarantees of platform approval. Sellers should check the final title, script and hashtags against the current TikTok Shop policy before publishing.
